@@ -1,0 +1,6 @@
+* {
+  background:    #0a0909;
+  background-alt:#0a0909;  
+  foreground:    #aeb8be;
+  selected:      #C6887A;
+}

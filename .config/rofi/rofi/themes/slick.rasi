@@ -1,0 +1,69 @@
+@import "~/.cache/wal/colors-rofi-dark.rasi"
+
+* {
+    background:          transparent;
+    background-color:    @background;
+    border-color:        rgba(255, 255, 255, 0.1);
+    text-color:          @foreground;
+    selected-normal-foreground: @color15;
+    selected-normal-background: rgba(255, 255, 255, 0.08);
+    accent-color:        @color4;
+    border-radius:       12px;
+    padding:             12px;
+    spacing:             6px;
+    font:                "JetBrainsMono Nerd Font 12";
+}
+
+window {
+    transparency:        "real";
+    location:            center;
+    anchor:              center;
+    width:               500px;
+    border:              2px;
+    padding:             20px;
+}
+
+mainbox {
+    children: [ inputbar, listview ];
+    spacing: 10px;
+}
+
+inputbar {
+    background-color: rgba(50, 50, 50, 0.6);
+    border-radius: 8px;
+    padding: 6px 10px;
+    children: [ prompt, entry ];
+}
+
+prompt {
+    text-color: @accent-color;
+    padding: 0px 6px 0px 0px;
+}
+
+entry {
+    expand: true;
+    text-color: @foreground;
+    placeholder: "Search…";
+}
+
+element selected {
+    background-color: @selected-normal-background;
+    text-color: @selected-normal-foreground;
+}
+
+element-icon {
+    size: 1.1em;
+    margin: 0px 6px 0px 0px;
+}
+
+listview {
+    lines: 6;
+    fixed-height: true;
+}
+
+element {
+    padding: 10px;
+    border-radius: 8px;
+    text-color: @foreground;
+}
+

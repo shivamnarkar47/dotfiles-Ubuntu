@@ -1,0 +1,70 @@
+@import url("colors.css");  /* Imports the colors from Pywal */
+
+/* === Global Styles === */
+* {
+  border: none;
+  border-radius: 5px;
+  font-family: "JetBrainsMono Nerd Font", monospace;
+  font-size: 14px;
+  padding: 0 6px;
+  min-height: 0;
+}
+
+window#waybar {
+  background-color: @background;
+  color: @foreground;
+  border-bottom: 2px solid @color3;
+}
+
+/* === Modules === */
+#workspaces button {
+  padding: 2px 6px;
+  margin: 2px;
+  background: transparent;
+  color: @foreground;
+}
+
+#workspaces button.focused {
+  background-color: @color3;
+  color: @foreground;
+}
+
+#clock,
+#cpu,
+#memory,
+#battery,
+#network,
+#pulseaudio,
+#tray,
+#custom-launcher {
+  background-color: @color0;
+  color: @foreground;
+  margin: 2px 3px;
+  padding: 3px 10px;
+}
+
+/* Hover and active effects */
+#workspaces button:hover {
+  background-color: @color2;
+  color: @background;
+}
+
+/* Battery warning */
+#battery.warning {
+  background-color: @color1;
+  color: @background;
+}
+
+#battery.critical {
+  background-color: red;
+  color: white;
+}
+
+/* Tooltip styling */
+tooltip {
+  background: @background;
+  color: @foreground;
+  border: 1px solid @color3;
+  border-radius: 5px;
+}
+
